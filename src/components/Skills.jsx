@@ -8,7 +8,7 @@ const Skills = () => {
         { name: 'MySQL/Database', percentage: 85, color: '#06B6D4' },
         { name: 'Java & Kotlin', percentage: 85, color: '#06B6D4' },
         { name: 'Tailwind CSS & Bootstrap', percentage: 80, color: '#f7bd1e' },
-        { name: 'Vue JS', percentage: 75, color: '#ffb384' },
+        { name: 'Vue JS & React Js', percentage: 75, color: '#ffb384' },
         { name: 'Python', percentage: 75, color: '#ffb384' },
        
        
